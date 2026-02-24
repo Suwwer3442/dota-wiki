@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply text-white font-sans overflow-x-hidden;
+  background-color: #0a0a0a;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 50px 50px;
+  background-attachment: fixed;
+  min-height: 100vh;
+  cursor: url('https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/cursor/default.png'), auto;
+}
+
+button,
+a,
+.cursor-pointer {
+  cursor: url('https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/cursor/pointer.png'), pointer;
+}
+
+@layer utilities {
+  .glass-panel {
+    background-color: rgba(30, 30, 35, 0.6);
+    @apply backdrop-blur-md border border-white/10 shadow-xl;
+  }
+
+  .text-glow {
+    text-shadow: 0 0 10px rgba(255, 60, 60, 0.5);
+  }
+
+  /* Magical Glow Effects - Using Standard CSS for reliability */
+  .hover-glow-str {
+    transition: all 0.3s ease;
+  }
+
+  .hover-glow-str:hover {
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.5);
+    border-color: rgba(239, 68, 68, 0.5);
+  }
+
+  .hover-glow-agi {
+    transition: all 0.3s ease;
+  }
+
+  .hover-glow-agi:hover {
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.5);
+    border-color: rgba(34, 197, 94, 0.5);
+  }
+
+  .hover-glow-int {
+    transition: all 0.3s ease;
+  }
+
+  .hover-glow-int:hover {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+    border-color: rgba(59, 130, 246, 0.5);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f0f0f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #666;
+}
